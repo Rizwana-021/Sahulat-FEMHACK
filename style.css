@@ -1,0 +1,629 @@
+/* =====================================
+   SAHULAT - FEMHACK PROJECT
+   Main Website Styling
+===================================== */
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Website Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F3F8F4;
+    color: #0F2A4A;
+    line-height: 1.6;
+}
+
+/* Main Header Section */
+header {
+    background-color: #FFFFFF;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Website Logo */
+header h1 {
+    color: #1E7A3E;
+    font-size: 28px;
+}
+
+/* Navigation Menu */
+nav a {
+    text-decoration: none;
+    color: #0F2A4A;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    background-color: #1E7A3E;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+/* Hero Heading */
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+/* Hero Paragraph */
+.hero p {
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* Search Input */
+.hero input {
+    padding: 14px;
+    width: 60%;
+    max-width: 450px;
+    border: none;
+    border-radius: 8px;
+}
+
+/* Section Common Styling */
+section {
+    padding: 50px 6%;
+}
+
+/* Section Headings */
+section h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1E7A3E;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        display: inline-block;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .hero input {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   SERVICE CATEGORIES SECTION
+===================================== */
+
+.categories {
+    background-color: #FFFFFF;
+}
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* Individual Category Card */
+.category-card {
+    background-color: #F3F8F4;
+    padding: 30px 15px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #E0EAE2;
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+    border-color: #2E9B4F;
+}
+
+/* Category Card Heading */
+.category-card h3 {
+    color: #1E7A3E;
+    margin-bottom: 10px;
+}
+
+/* Category Card Text */
+.category-card p {
+    color: #555555;
+    font-size: 14px;
+}
+
+/* Mobile Responsive Categories */
+@media (max-width: 768px) {
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 375px) {
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   TRUSTED PROVIDERS SECTION
+===================================== */
+
+.providers {
+    background-color: #F3F8F4;
+}
+
+.section-description {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+.provider-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.provider-card {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #E0EAE2;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.provider-card h3 {
+    color: #0F2A4A;
+    margin: 15px 0 8px;
+}
+
+.provider-card p {
+    margin: 8px 0;
+    color: #555;
+}
+
+.provider-card h4 {
+    color: #1E7A3E;
+    margin: 15px 0;
+}
+
+.verified {
+    background-color: #E3F4E8;
+    color: #1E7A3E;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.provider-card button {
+    background-color: #1E7A3E;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Responsive Provider Cards */
+@media (max-width: 768px) {
+    .provider-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .provider-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   BOOKING FORM DESIGN
+===================================== */
+
+.booking-section {
+    background-color: #FFFFFF;
+}
+
+.booking-form {
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: #F3F8F4;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.booking-form label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: bold;
+    color: #0F2A4A;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #D5E2D8;
+    border-radius: 8px;
+    font-size: 15px;
+    background-color: #FFFFFF;
+}
+
+.booking-form textarea {
+    min-height: 100px;
+}
+
+.booking-form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    background-color: #1E7A3E;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.booking-form button:hover {
+    background-color: #2E9B4F;
+}
+
+/* =====================================
+   MY BOOKINGS SECTION
+===================================== */
+
+.bookings {
+    background-color: #F3F8F4;
+}
+
+.booking-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.booking-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #FFFFFF;
+    border-radius: 10px;
+    border: 1px solid #E0EAE2;
+}
+
+.booking-item h3 {
+    color: #0F2A4A;
+}
+
+.booking-item p {
+    color: #666666;
+    font-size: 14px;
+}
+
+.status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.pending {
+    background: #FFF3CD;
+    color: #856404;
+}
+
+.confirmed {
+    background: #D1ECF1;
+    color: #0C5460;
+}
+
+.completed {
+    background: #D4EDDA;
+    color: #155724;
+}
+
+.cancelled {
+    background: #F8D7DA;
+    color: #721C24;
+}
+
+@media (max-width: 480px) {
+    .booking-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+/* Hero Section Image */
+
+.hero-image {
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+    display: block;
+    border-radius: 12px;
+}
+
+/* HERO IMAGE FULL SIZE FIX */
+
+.hero {
+    padding: 0 !important;
+    margin: 0;
+    min-height: auto;
+    background: #ffffff;
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    border-radius: 0;
+}
+
+/* =================================
+   PRICING SECTION DESIGN
+================================= */
+
+.pricing {
+    background: #F3F8F4;
+    text-align: center;
+}
+
+.pricing-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 1050px;
+    margin: 35px auto;
+}
+
+.price-card {
+    background: #FFFFFF;
+    padding: 30px 20px;
+    border-radius: 12px;
+    border: 1px solid #E0EAE2;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+.price-card h3 {
+    color: #0F2A4A;
+    margin-bottom: 18px;
+}
+
+.price-card h2 {
+    color: #1E7A3E;
+    margin-bottom: 20px;
+}
+
+.price-card p {
+    color: #555555;
+    margin: 14px 0;
+}
+
+.price-card a {
+    display: inline-block;
+    background: #1E7A3E;
+    color: white;
+    padding: 11px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.price-card a:hover {
+    background: #2E9B4F;
+}
+
+.featured {
+    border: 2px solid #1E7A3E;
+    transform: translateY(-8px);
+}
+
+.popular {
+    display: inline-block;
+    background: #2E9B4F;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.price-note {
+    color: #666666;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .pricing-container {
+        grid-template-columns: 1fr;
+    }
+
+    .featured {
+        transform: none;
+    }
+}
+
+/* Hero Search Box */
+
+.hero-search {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+    flex-wrap: wrap;
+}
+
+.hero-search input {
+    width: 350px;
+    max-width: 100%;
+    padding: 13px;
+    border: 1px solid #D5E2D8;
+    border-radius: 8px;
+}
+
+.hero-search a {
+    background: #1E7A3E;
+    color: white;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.home-service-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
+}
+
+/* Health Services Image */
+.health-service-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
+}
+
+/* Bills & Top-ups Image */
+.bills-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
+}
+
+/* Education Services Image */
+.education-image {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    display: block;
+    border-radius: 10px;
+}
+
+footer {
+  background-color: #1f2937; /* Dark slate background (ya #ffffff rakhein agar light chahiye) */
+  color: #f9fafb;
+  text-align: center;
+  padding: 40px 20px;
+  margin-top: 60px;
+  border-top: 1px solid #e5e7eb;
+}
+
+footer h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+footer p {
+  font-size: 14px;
+  color: #9ca3af;
+  margin: 6px 0;
+}
+
+
+/* =====================================
+   FINAL RESPONSIVE DESIGN
+===================================== */
+
+/* Prevent Horizontal Scrolling */
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* Tablet Screen */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        padding: 55px 18px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .provider-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile Screen */
+@media (max-width: 480px) {
+
+    section {
+        padding: 35px 15px;
+    }
+
+    .category-container,
+    .provider-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 24px;
+    }
+
+    .booking-form {
+        padding: 18px;
+    }
+
+    .booking-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    footer {
+        text-align: center;
+        padding: 20px;
+    }
+}
+

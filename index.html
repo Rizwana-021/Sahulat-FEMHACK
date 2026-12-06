@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahulat - Everyday Services</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="logo">Sahulat.</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#providers">Providers</a>
+            <a href="#bookings">My Bookings</a>
+            <a href="#pricing">Pricing</a>
+        </nav>
+
+        <a href="#booking" class="nav-button">Book Now</a>
+    </header>
+
+    <section class="hero" id="home">
+        <img src="image/hero.jpg" alt="Sahulat Home Services" class="hero-image">
+        
+        <!-- Hero Search Box -->
+<div class="hero-search">
+    <input type="search"
+           placeholder="Search for a service...">
+    <a href="#providers">Find Services</a>
+</div>
+
+    </section>
+
+    <!-- Service Categories Section -->
+<section class="categories" id="services">
+
+    <h2>Explore Our Services</h2>
+
+    <p style="text-align:center;">
+        Everything you need, all in one place.
+    </p>
+   <br><br>
+    <div class="category-container">
+
+        <div class="category-card">
+
+            <img src="image/home-services.png"
+            alt="Sahulat Home Services"
+            class="home-service-image">
+
+            <h3>🏠 Home Services</h3>
+            <p>Cleaning, plumbing and repairs.</p>
+        </div>
+
+        <div class="category-card">
+
+           <!-- Health Services Image -->
+             <img src="image/health-services.png"
+             alt="Sahulat Health Services"
+             class="health-service-image">
+
+            <h3>🏥 Health</h3>
+            <p>Healthcare appointments.</p>
+        </div>
+
+        <div class="category-card">
+
+            <!-- Bills & Top-ups Image -->
+           <img src="image/bills-topups.png"
+             alt="Bills and Top-ups"
+             class="bills-image">
+
+            <h3>💳 Bills & Top-ups</h3>
+            <p>Manage everyday payments.</p>
+        </div>
+
+        <div class="category-card">
+
+            <!-- Education Services Image -->
+<img src="image/education-services.png"
+     alt="Sahulat Education Services"
+     class="education-image">
+
+            <h3>📚 Education</h3>
+            <p>Find tutors and learning support.</p>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Trusted Service Providers Section -->
+<section class="providers" id="providers">
+
+    <h2>Our Trusted Providers</h2>
+
+    <p class="section-description">
+        Professional help you can trust.
+    </p>
+
+    <div class="provider-container">
+
+        <!-- Provider Card 1 -->
+        <div class="provider-card">
+            <img src="image/Plumbing-Service.png"
+            alt="Plumbing Service"
+            class="provider-image">
+            <span class="verified">✔ Verified</span>
+            <h3>Ahmed Ali</h3>
+            <p>Plumbing Services</p>
+            <p>📍 Karachi, Baldia Town</p>
+            <p>⭐ 4.8 Rating</p>
+            <h4>PKR 1,500 - 3,000</h4>
+            <button>View Profile</button>
+        </div>
+
+        <!-- Provider Card 2 -->
+        <div class="provider-card">
+            <img src="image/Electrician-Service.png" alt="">
+            <span class="verified">✔ Verified</span>
+            <h3>Usman Khan</h3>
+            <p>Electrician Services</p>
+            <p>📍 Karachi, Saddar</p>
+            <p>⭐ 4.7 Rating</p>
+            <h4>PKR 1,000 - 2,500</h4>
+            <button>View Profile</button>
+        </div>
+
+        <!-- Provider Card 3 -->
+        <div class="provider-card">
+            <img src="image/Home-Cleaning.png" alt="">
+            <span class="verified">✔ Verified</span>
+            <h3>Fatima Noor</h3>
+            <p>Home Cleaning</p>
+            <p>📍 Karachi, Clifton</p>
+            <p>⭐ 4.9 Rating</p>
+            <h4>PKR 2,000 - 4,000</h4>
+            <button>View Profile</button>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Booking Form Section -->
+<section class="booking-section" id="booking">
+
+    <h2>Book Your Service</h2>
+    <p class="section-description">Schedule your service easily.</p>
+
+    <form class="booking-form">
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="03XXXXXXXXX"
+        pattern="03[0-9]{9}" required>
+
+        <label>Select Area</label>
+        <select required>
+            <option value="">Choose your area</option>
+            <option>Baldia Town</option>
+            <option>Saddar</option>
+            <option>Clifton</option>
+            <option>Gulshan</option>
+        </select>
+
+        <label>Booking Date</label>
+        <input type="date" required>
+
+        <label>Time Slot</label>
+        <select required>
+            <option value="">Choose time</option>
+            <option>Morning (9 AM - 12 PM)</option>
+            <option>Afternoon (12 PM - 4 PM)</option>
+            <option>Evening (4 PM - 8 PM)</option>
+        </select>
+
+        <label>Additional Notes</label>
+        <textarea placeholder="Describe your requirements" required></textarea>
+
+        <button type="submit">Confirm Booking</button>
+
+    </form>
+
+</section>
+
+<!-- My Bookings Section -->
+<section class="bookings" id="bookings">
+
+    <h2>My Bookings</h2>
+    <p class="section-description">
+        Track your service bookings easily.
+    </p>
+
+    <div class="booking-list">
+
+        <div class="booking-item">
+            <div>
+                <h3>Plumbing Service</h3>
+                <p>Ahmed Ali | 06 December 2026</p>
+            </div>
+            <span class="status pending">Pending</span>
+        </div>
+
+        <div class="booking-item">
+            <div>
+                <h3>Electrician Service</h3>
+                <p>Usman Khan | 07 December 2026</p>
+            </div>
+            <span class="status confirmed">Confirmed</span>
+        </div>
+
+        <div class="booking-item">
+            <div>
+                <h3>Home Cleaning</h3>
+                <p>Fatima Noor | 05 December 2026</p>
+            </div>
+            <span class="status completed">Completed</span>
+        </div>
+
+        <div class="booking-item">
+            <div>
+                <h3>Repair Service</h3>
+                <p>Service Request | 04 December 2026</p>
+            </div>
+            <span class="status cancelled">Cancelled</span>
+        </div>
+
+    </div>
+</section>
+
+<!-- =================================
+     PRICING SECTION
+================================= -->
+
+<section class="pricing" id="pricing">
+
+    <h2>Our Service Pricing</h2>
+
+    <p class="section-description">
+        Affordable prices for your everyday needs.
+    </p>
+
+    <div class="pricing-container">
+
+        <div class="price-card">
+            <h3>Basic</h3>
+            <h2>PKR 1,000</h2>
+            <p>Basic home maintenance</p>
+            <p>Standard service support</p>
+            <p>Local area coverage</p>
+            <a href="#booking">Book Now</a>
+        </div>
+
+        <div class="price-card featured">
+            <span class="popular">Popular</span>
+            <h3>Standard</h3>
+            <h2>PKR 2,500</h2>
+            <p>Professional home services</p>
+            <p>Priority service support</p>
+            <p>Quality professionals</p>
+            <a href="#booking">Book Now</a>
+        </div>
+
+        <div class="price-card">
+            <h3>Premium</h3>
+            <h2>PKR 4,000</h2>
+            <p>Complete home assistance</p>
+            <p>Premium service support</p>
+            <p>Verified professionals</p>
+            <a href="#booking">Book Now</a>
+        </div>
+
+    </div>
+
+    <p class="price-note">
+        * Sample starting prices. Actual charges may vary by service.
+    </p>
+
+</section>
+
+    <footer>
+        <h2>Sahulat.</h2>
+        <p>Your everyday services, made simple.</p>
+        <p>© 2026 Sahulat. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
